@@ -5,7 +5,7 @@
 ### Building. Breaking. Learning. Evolving.
 
 [![GitHub](https://github.com/Maheshwaricodespace)
-[![LinkedIn](www.linkedin.com/in/maheshwari-s-083551322)
+[![LinkedIn]([www.linkedin.com/in/maheshwari-s-083551322](https://www.linkedin.com/in/maheshwari-s-083551322/))
 
 </div>
 
