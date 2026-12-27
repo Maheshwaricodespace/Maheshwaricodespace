@@ -4,8 +4,8 @@
 
 ### Building. Breaking. Learning. Evolving.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-ffffff?style=flat-square&logo=github&logoColor=black)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://github.com/Maheshwaricodespace)
+[![LinkedIn](www.linkedin.com/in/maheshwari-s-083551322)
 
 </div>
 
